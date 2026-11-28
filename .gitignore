@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+
+# Private configuration and runtime data
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.pfx
+*.pem
+*.key
+*.log
+__pycache__/
+.venv/
+backups/
+native-ollama-logs/

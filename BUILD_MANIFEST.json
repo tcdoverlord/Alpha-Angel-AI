@@ -1,0 +1,8 @@
+{
+  "version": "5.0.0-docker-alpha3.1",
+  "base_archive": "Alpha-Angel-AI-5.0-AMD-Alpha3.zip",
+  "base_sha256": "d056cd94159b5c910b2310c1f9b2f10294f060e383fb174a97c95c91f1142801",
+  "targeted_tests_passed": 17,
+  "hardware_validation": "pending",
+  "data_migration": "none intended"
+}
